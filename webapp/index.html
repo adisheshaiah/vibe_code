@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cake Raffle</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <main class="container raffle">
+      <h1>Cake Raffle</h1>
+      <p class="lead">Enter your name to join the raffle — then press Draw to pick a winner.</p>
+
+      <form id="entryForm" class="entry-form" autocomplete="off">
+        <input id="nameInput" type="text" placeholder="Your name" aria-label="Name" required>
+        <button id="addBtn" type="submit">Add</button>
+      </form>
+
+      <div class="participants">
+        <h2>Participants <small id="count">(0)</small></h2>
+        <ul id="list" class="list"></ul>
+      </div>
+
+      <div class="controls">
+        <button id="drawBtn" class="primary">Draw Winner</button>
+        <button id="clearBtn" class="muted">Clear</button>
+      </div>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
